@@ -1,1 +1,1 @@
-Welcome to the minotor wiki!
+Minotor's wiki is available here : http://www.wiki.minotor.org
