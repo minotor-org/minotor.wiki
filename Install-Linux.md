@@ -33,7 +33,7 @@ If you don't explicitly tell QtCreator to use Qt 4.8.x, it might not do so by de
 
 `/home/mo/Downloads/minotor/Core/minoanimation.h:25: error: QGraphicsScene: No such file or directory`
   `#include <QGraphicsScene>`
-                           ^
+                           
 To fix this, (in QtCreator) go to //Tools -> Options -> Qt Versions// and have a look at the version(s) listet there. If there's no Qt 4.8, click add and point it to the qmake-qt4 binary on your system.\\
 For ArchLinux this would be ''/usr/bin/qmake-qt4''\\
 Apply Changes and go to the tab labeled "Kits" (//Tools -> Options -> Kits//).\\
