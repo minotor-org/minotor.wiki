@@ -1,8 +1,8 @@
 Minotor is a free software dedicated to VJing. The goal of this project is to create a powerfull tool to enhance musical performance with synchronized animations.
 
-Minotor has been designed to produce **low resolution graphics** adapted to **Led Matrix** display. Minotor's team works for the moment with a 24*16 pixels matrix but you can use Minotor with higher resolutions.
+Minotor has been designed to produce **low resolution graphics** adapted to **Led Matrix** display. Minotor's team works for the moment with a 32*16 pixels matrix but you can use Minotor with higher resolutions.
 
-You can use Minotor with any display like a screen or a video projector but the rendering resolution must stay relatively low, no Full HD here :-)
+You can use Minotor with any display like a screen or a video projector but the rendering resolution must stay relatively low, no Full HD here :)
 
 Minotor is ready for live performance and is **fully controlable using any midi controler**.
 
