@@ -1,4 +1,4 @@
-To run Minotor from the source code you will need to install these tools
+``To run Minotor from the source code you will need to install these tools
   * [[https://docs.google.com/file/d/0B1LZKOBK6wYBQXl1d2pEX3FnZlE/edit?usp=sharing|MinGw 4.4]] (Unzip in C:\MinGW\
   * [[http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-win-opensource-4.8.5-mingw.exe|Qt 4.8.5]] (C++ framework used to code Minotor)
   * [[http://download.qt-project.org/official_releases/qtcreator/2.8/2.8.1/qt-creator-windows-opensource-2.8.1.exe|QtCreator]] (IDE to write code and compile)
@@ -10,11 +10,11 @@ To run Minotor from the source code you will need to install these tools
   * Create a directory on your computer where you want to put the source code (ex : C:\Minotor , I’ll consider this is the base directory change with your chosen directory for the following instructions )
   * Open a command line and go to this directory
 
-    cd C:\Minotor
+`cd C:\Minotor`
 
   * Get the source code
 
-    git clone https://github.com/neomilium/minotor
+`https://github.com/minotor-org/minotor.git`
 
 Now you should have Minotor’s source code on your computer (C:\Minotor\minotor)
 
