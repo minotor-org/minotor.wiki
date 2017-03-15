@@ -10,4 +10,4 @@ In our vision, producing beautiful animations is a good thing but **synchronize 
 
 It's also possible to run Minotor in standalone mode (with internal clock) but for best results you should consider getting the clock from your external sequencer.
 
-media{{ :minotor-screenshot.png?300 |}}
+![](http://www.minotor.org/wp-content/uploads/2013/05/minotor-screenshot.png)
