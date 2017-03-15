@@ -1,6 +1,6 @@
 This page is an how-to build Minotor from sources on GNU/Linux based system.
 
-**Requirements**
+## Requirements
 
 To build Minotor from the source code you will need to install some tools:
   * Qt 4.8 (C++ framework used to code Minotor)
@@ -11,7 +11,7 @@ Under Debian-based OS:
 
 `sudo apt-get install qt4-dev-tools libasound2-dev gcc build-essential libqt4-dev qtcreator`
 
-**Build**
+## Build
 
 In the folder of your choice, clone our Git repository:
 
@@ -28,7 +28,7 @@ Now start Qt creator (Qt/Tools/QtCreator/bin) and open the minotor.pro file loca
 
 Now, you should have everything to compile and run minotor. First compilation may take some time, then you can run Minotor very fast.
 
-**Tip:**\\
+### Tip
 If you don't explicitly tell QtCreator to use Qt 4.8.x, it might not do so by default and use version 5 instead, which will prevent a successful compilation of the project and throw an error like this:
 
 `/home/mo/Downloads/minotor/Core/minoanimation.h:25: error: QGraphicsScene: No such file or directory`
