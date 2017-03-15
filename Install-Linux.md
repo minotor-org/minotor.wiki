@@ -15,7 +15,7 @@ Under Debian-based OS:
 
 In the folder of your choice, clone our Git repository:
 
-`git clone https://github.com/neomilium/minotor.git`
+`git clone https://github.com/minotor-org/minotor.git`
 
 Now start Qt creator (Qt/Tools/QtCreator/bin) and open the minotor.pro file located in Minotor root directory. The first time, you have to configure the build options:
   * Press "Manage...". This button appears if you move you mouse next to "Desktop Qt 5.4.1 GCC...." 
