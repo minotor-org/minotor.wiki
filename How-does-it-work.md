@@ -8,10 +8,10 @@ If you need to use some kind of video, you can still use the animated gif animat
 Minotor embed for the moment more than 10 animations that are fully configurable to fit your needs. You can for example change the color, the speed, the density of each animation.
 Some properties are common to all animations (ex : color, loop), others are dedicated to specific animations.
 
-## Animation property
+### Animation property
 Each animation has many properties. Each property is configurable through his parameters to adapt the animation rendering to your needs. 
 
-## Animation parameter
+### Animation parameter
 A parameter is a value that will change an animation property. Most animation properties have only one parameter but some can have multiple parameters. The best example is the color property that will be controled using two parameters : hue and lightness. The result of each parameters value will be the property value, in this case hue and lightness values will give us the color value.
  
 ## Animation groups
@@ -31,8 +31,8 @@ Minotor has a program bank where you can create multiple programs for your video
 ## Modes
 Minotor has two display modes dedicated to various situations.
 
-## Editor mode
+### Editor mode
 In this mode, you can acces to the animations library and the program bank. You can drag animations to your programs and configure them in order to prepare your live performance.
 
-## Live mode
+### Live mode
 In this mode, you can acces to the program bank and to the master. This mode is dedicated to the live performance as you can play with the master and change the "On Air" program.
